@@ -1,0 +1,55 @@
+.header {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    span {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 50px;
+      height: 50px;
+      background-color: oklch(54.6% 0.245 262.881);
+      border-radius: 15px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #fff;
+      font-size: 26px;
+      font-weight: 600;
+    }
+    h2 {
+      font-family: inter;
+      font-size: 26px;
+      color: #fff;
+      font-weight: 700;
+    }
+  }
+  .navi {
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    align-items: center;
+    gap: 40px;
+  }
+  .nav {
+    font-family: inter;
+    text-decoration-line: none;
+    font-weight: 700;
+    font-size: 18px;
+    color: #fff;
+    &:hover {
+      color: oklch(50.844% 0.19737 262.708);
+    }
+  }
+  .register {
+    display: flex;
+    justify-content: center;
+    width: 20%;
+    gap: 10px;
+  }
+}

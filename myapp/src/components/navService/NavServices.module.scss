@@ -1,0 +1,266 @@
+.content_nav {
+  margin-top: 120px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  .nav_text {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    h2 {
+      font-family: inter;
+      font-size: 26px;
+      color: #00296d;
+    }
+  }
+  .content {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    view-timeline-name: --revealing-block;
+    view-timeline-axis: block;
+    animation: reveal linear both;
+    animation-timeline: --revealing-block;
+    animation-range: entry 50% cover 40%;
+    div {
+      width: 410px;
+      height: 220px;
+    }
+    .first {
+      position: relative;
+      background-image: url("https://daclinic.kg/uploads/services/dc2b391b-d738-4d86-b784-5876e429098d.webp?w=640&q=75");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      border-radius: 20px;
+
+      .cont {
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        border-radius: 20px;
+        width: 100%;
+        height: 100%;
+        line-height: 120%;
+        background: linear-gradient(rgba(2, 81, 199, 0.9));
+        h3 {
+          color: #fff;
+          font-family: inter;
+          font-size: 19px;
+        }
+        p {
+          font-family: inter;
+          color: #fff;
+          text-align: left;
+          font-size: 14px;
+        }
+      }
+    }
+    .second {
+      position: relative;
+      background-image: url("	https://daclinic.kg/uploads/services/da56e913-d5d8-4457-945e-5fd46ffa6efd.webp?w=640&q=75");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      border-radius: 20px;
+
+      .cont {
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        border-radius: 20px;
+        width: 100%;
+        height: 100%;
+        line-height: 120%;
+        background: linear-gradient(rgba(153, 208, 238, 0.9));
+        h3 {
+          color: rgba(2, 81, 199, 0.9);
+          font-family: inter;
+          font-size: 19px;
+        }
+        p {
+          font-family: inter;
+          color: #fff;
+          text-align: left;
+          font-size: 14px;
+        }
+      }
+    }
+    .three {
+      position: relative;
+      background-image: url("https://daclinic.kg/uploads/services/5cde4007-0570-4f04-a1dc-d672f037cf29.webp?w=1080&q=75");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      border-radius: 20px;
+
+      .cont {
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        border-radius: 20px;
+        width: 100%;
+        height: 100%;
+        line-height: 120%;
+        background: linear-gradient(rgba(2, 81, 199, 0.9));
+        h3 {
+          color: #fff;
+          font-family: inter;
+          font-size: 19px;
+        }
+        p {
+          font-family: inter;
+          color: #fff;
+          text-align: left;
+          font-size: 14px;
+        }
+      }
+    }
+    .five {
+      position: relative;
+      background-image: url("https://daclinic.kg/uploads/services/8a7bda58-94e4-4914-813c-03581d81f5a5.webp?w=640&q=75");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      border-radius: 20px;
+
+      .cont {
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        border-radius: 20px;
+        width: 100%;
+        height: 100%;
+        line-height: 120%;
+        background: linear-gradient(rgba(2, 81, 199, 0.9));
+        h3 {
+          color: #fff;
+          font-family: inter;
+          font-size: 19px;
+        }
+        p {
+          font-family: inter;
+          color: #fff;
+          text-align: left;
+          font-size: 14px;
+        }
+      }
+    }
+    .four {
+      position: relative;
+      background-image: url("https://daclinic.kg/uploads/services/e0654c7e-b5cd-4acc-93de-d8dc98ac1dc1.webp?w=1080&q=75");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      border-radius: 20px;
+
+      .cont {
+        background: linear-gradient(rgba(153, 208, 238, 0.9));
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        border-radius: 20px;
+        width: 100%;
+        height: 100%;
+        line-height: 120%;
+        h3 {
+          color: rgba(2, 81, 199, 0.9);
+          font-family: inter;
+          font-size: 19px;
+        }
+        p {
+          font-family: inter;
+          color: #fff;
+          text-align: left;
+          font-size: 14px;
+        }
+      }
+    }
+    .six {
+      position: relative;
+      background-image: url("https://daclinic.kg/uploads/services/bb204398-3827-4577-81f3-b5dd17e9c9e6.webp?w=640&q=75");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      border-radius: 20px;
+
+      .cont {
+        background: linear-gradient(rgba(153, 208, 238, 0.9));
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        border-radius: 20px;
+        width: 100%;
+        height: 100%;
+        line-height: 140%;
+        h3 {
+          line-height: 140%;
+          color: rgba(2, 81, 199, 0.9);
+          font-family: inter;
+          font-size: 19px;
+        }
+        p {
+          font-family: inter;
+          color: #fff;
+          text-align: left;
+          font-size: 14px;
+        }
+      }
+    }
+  }
+  .btn_nav {
+    display: flex;
+    justify-content: center;
+    button {
+      width: 140px;
+      height: 50px;
+      border: none;
+      background-color: oklch(56.418% 0.16999 263.223);
+      color: #fafafa;
+      font-family: inter;
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 20px;
+      font-size: 14px;
+      transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+      cursor: pointer;
+      &:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        border-radius: 20px;
+        transition: all 0.3s ease;
+      }
+      &:active {
+        transform: scale(0.95);
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+      }
+    }
+  }
+}
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
